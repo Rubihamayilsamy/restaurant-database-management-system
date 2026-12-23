@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Database Management System",
+  "description": "A complete client-side restaurant management dashboard for food items, customers, tables, orders, billing with GST, and sales reports using LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
